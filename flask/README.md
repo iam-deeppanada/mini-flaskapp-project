@@ -1,3 +1,16 @@
+# 🚀 Custom Project - Order API (Modified)
+
+> This project is extended from a Docker sample project and customized to implement an Order API.
+
+## 🔥 What I Added
+- `/order` API endpoint
+- Supports GET & POST methods
+- Generates unique Order ID using UUID
+- Deployed on AWS EC2 using Docker
+
+---
+
+
 ## Compose sample application
 ### Python/Flask application
 
